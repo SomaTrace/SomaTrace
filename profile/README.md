@@ -34,13 +34,13 @@ SomaTrace is built by two founders who together cover the two things this produc
 
 - **The practitioner.** The idea came directly from hands-on work alongside health practitioners — from watching good clinicians lose good information to bad tooling. That founder brings the clinical workflow, the language of the field, and the trust of the practitioner community the product is built for. The features exist because a real practitioner needed them, not because they demo well.
 
-- **The engineer.** The other founder is a systems and security engineer who builds privacy-first software for a living. In a category handling some of the most sensitive information a person has, that discipline is the product, not a feature bolted on later.
+- **The technical founder.** The other founder turns that vision into specific features and user flows, and directs the app's technical design and AI-assisted development. In a category handling some of the most sensitive information a person has, privacy is part of the design from the start.
 
 Neither half works without the other. Clinical software built without the room feels wrong to the people using it; software built without security discipline shouldn't be trusted with this data at all. SomaTrace is the deliberate pairing of both.
 
 ## Status
 
-SomaTrace is in **active pre-launch development.** No real patient data flows through any current build — development runs on synthetic data while the privacy, hosting, and pilot groundwork is completed. This repository is the public home for the project; the application itself is developed privately.
+SomaTrace is in **pre-launch development.** No real patient data flows through any current build — development runs on synthetic data while the privacy, hosting, and pilot groundwork is completed. This repository is the public home for the project; the application itself is developed privately.
 
 ## Disclaimer
 
